@@ -1,0 +1,25 @@
+# Entorno virtual (penalizacion severa si se sube)
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Django
+staticfiles/
+*.log
+
+# Pruebas locales / secretos
+body.json
+.env
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OJO: db.sqlite3 NO se ignora -> se entrega poblada para la revision docente.
+# OJO: media/ NO se ignora -> logos e imagenes de platos viajan al repo.
