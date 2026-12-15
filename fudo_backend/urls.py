@@ -28,9 +28,10 @@ urlpatterns = [
     # POST {"refresh": ...} -> {"access": ...}
     path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
 
-    # --- Fase 4: endpoints de negocio (aun NO implementados) ---
-    # Al crear catalogo/urls.py con los ViewSets, descomentar esta linea.
-    # path('api/', include('catalogo.urls')),
+    # --- Endpoints de negocio (app catalogo) ---
+    # Incluye: /api/restaurante/, /api/categorias/ y /api/platos/ (+ <pk>/).
+    # Van despues de las rutas de token para que /api/token/ se resuelva primero.
+    path('api/', include('catalogo.urls')),
 ]
 
 # Sirve /media/ (imagenes de platos y logo) en desarrollo.
